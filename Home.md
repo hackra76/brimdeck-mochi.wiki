@@ -1,14 +1,14 @@
-# BrimDeck + Mochi Companion
+# BrimDeck + Nimbus Companion
 
-**brimdeck-mochi** combines [BrimDeck](https://github.com/MoFeng2223/BrimDeck) (a native C#/WPF Windows 11 Dynamic Island) with the animated **Mochi** AI companion inspired by [Coucou](https://github.com/Louis-CFM/coucou).
+**brimdeck-nimbus** pairs [BrimDeck](https://github.com/MoFeng2223/BrimDeck) (a native C#/WPF Windows 11 Dynamic Island) with **Nimbus**, an original animated cloud AI companion rendered natively in WPF.
 
 ## Pages
-- [[Mochi Companion|Mochi-Companion]] — Procedural WPF rendering, animation states, and interactive gestures
-- [[Antigravity Integration|Antigravity-Integration]] — Live quota mood mapping, `.db-wal` activity detection, and named-pipe hooks
+- [[Nimbus Companion|Nimbus-Companion]] — Procedural WPF cloud rendering, animation states, outfits, and interactive gestures
+- [[Antigravity Integration|Antigravity-Integration]] — Live best-pool quota mood mapping, `.db*` activity detection, and named-pipe hooks
 
 ## Credits & Acknowledgments
 - **[BrimDeck](https://github.com/MoFeng2223/BrimDeck)** by **[MoFeng2223](https://github.com/MoFeng2223)** — Original Windows 11 Dynamic Island base app, quota monitoring, media controls, and WPF architecture (Apache-2.0).
-- **[Coucou](https://github.com/Louis-CFM/coucou)** by **[Louis-CFM](https://github.com/Louis-CFM)** — Original **Mochi** character design, procedural expressions, gestures, and animation state machine.
+- **[Coucou](https://github.com/Louis-CFM/coucou)** by **[Louis Raillé](https://github.com/Louis-CFM)** — Companion state/tween architecture inspiration (MIT License). Nimbus is an original cloud character, look, and sound set created for this fork.
 
 ## Build & Run
 Requires **.NET 10 SDK** on Windows 10/11 (x64):
